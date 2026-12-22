@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+apps/web/.next/
+apps/web/out/
+apps/web/dist/
+apps/api/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local private storage & exports (never commit customer files)
+apps/api/storage_data/
+*.db
+*.sqlite
+
+# Local rendered promo videos
+*.mp4
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+*.log
