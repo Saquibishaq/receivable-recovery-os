@@ -11,7 +11,7 @@ from src.core.config import get_settings
 from src.core.database import Base
 
 config = context.config
-config.set_main_option("sqlalchemy.url", get_settings().database_url)
+config.set_main_option("sqlalchemy.url", get_settings().async_database_url)
 target_metadata = Base.metadata
 
 
