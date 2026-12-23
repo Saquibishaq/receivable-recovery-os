@@ -4,6 +4,15 @@ An evidence-first B2B SaaS receivables intelligence platform for Indian micro an
 
 > **Disclaimer:** Prepared from records supplied by the workspace; not legal advice; verify before external use.
 
+## Live Deployment
+
+- **Web App (Vercel):** https://receivable-recovery-os.vercel.app
+- **Backend API (Render):** https://receivable-recovery-os-api.onrender.com
+- **API Health Check:** https://receivable-recovery-os.vercel.app/health
+- **API Docs (Swagger):** https://receivable-recovery-os-api.onrender.com/docs
+
+*(Note: The backend runs on Render's free tier, so the first request after ~15 minutes of inactivity may take ~30–60 seconds to wake up.)*
+
 ## Architecture Overview
 
 Modular monolith with strict tenant isolation:
